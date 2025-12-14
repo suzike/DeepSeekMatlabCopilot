@@ -105,6 +105,6 @@ A: 您的代码和提示词仅会发送给 DeepSeek 官方 API 用于生成结�
 * **Author**: 林南橘  
 * **Feedback**: 请在 GitHub Issues 中反馈 Bug 或建议。
 
-\<div align="center"\>  
+
 Designed with ❤️ for the MATLAB Community  
-\</div\>
+
